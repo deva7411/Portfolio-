@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Deeven V M - Full-Stack Developer & Python Developer Portfolio">
+    <meta name="keywords" content="Full-Stack Developer, Python Developer, Web Developer, Freelancer">
+    <meta name="author" content="Deeven V M">
+    <title>Deeven V M | Full-Stack Developer & Python Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo"><span class="logo-text">Deeven</span><span class="logo-dot"></span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle"
+                aria-label="Toggle Menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <canvas id="bgCanvas"></canvas>
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-greeting"><span class="greeting-line"></span><span class="greeting-text">Welcome to my
+                        universe</span></div>
+                <h1 class="hero-title"><span class="title-line">Hi, I'm</span><span class="title-name">Deeven V M</span>
+                </h1>
+                <p class="hero-subtitle"><span class="subtitle-text" id="typedText"></span><span
+                        class="cursor-blink">|</span></p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary"><span class="btn-text">View Projects</span><span
+                            class="btn-glow"></span></a>
+                    <a href="#contact" class="btn btn-secondary"><span class="btn-text">Hire Me</span><span
+                            class="btn-border"></span></a>
+                </div>
+            </div>
+            <div class="hero-3d" id="hero3d"></div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div><span>Scroll to explore</span>
+        </div>
+    </section>
+    <section class="skills" id="skills">
+        <div class="section-container">
+            <div class="section-header"><span class="section-tag">My Expertise</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Crafting digital experiences with cutting-edge technologies</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-category="frontend">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="skill-icon">💻</div>
+                        <h3 class="skill-title">Frontend</h3>
+                        <div class="skill-tags"><span class="skill-tag">HTML5</span><span
+                                class="skill-tag">CSS3</span><span class="skill-tag">JavaScript</span></div>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="90"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="backend">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="skill-icon">⚙️</div>
+                        <h3 class="skill-title">Backend</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Flask</span>
+                            <span class="skill-tag">Node js</span>
+                            <span class="skill-tag">Express js</span>
+                        </div>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="85"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="programming">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="skill-icon">☕</div>
+                        <h3 class="skill-title">Programming</h3>
+                        <div class="skill-tags"><span class="skill-tag">Java</span><span class="skill-tag">Python</span>
+                        </div>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="80"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="data">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="skill-icon">📊</div>
+                        <h3 class="skill-title">Data Analysis</h3>
+                        <div class="skill-tags"><span class="skill-tag">Python</span><span
+                                class="skill-tag">Pandas</span><span class="skill-tag">Visualization</span></div>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="85"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="tools">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="skill-icon">🛠️</div>
+                        <h3 class="skill-title">Tools</h3>
+                        <div class="skill-tags"><span class="skill-tag">Git</span><span
+                                class="skill-tag">GitHub</span><span class="skill-tag">VS Code</span></div>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="88"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card" data-category="concepts">
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="skill-icon">🧠</div>
+                        <h3 class="skill-title">Concepts</h3>
+                        <div class="skill-tags"><span class="skill-tag">OOP</span><span class="skill-tag">REST
+                                APIs</span><span class="skill-tag">SDLC</span></div>
+                        <div class="skill-level">
+                            <div class="level-bar" data-level="82"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="projects" id="projects">
+        <div class="section-container">
+            <div class="section-header"><span class="section-tag">Featured Work</span>
+                <h2 class="section-title">My Projects</h2>
+                <p class="section-subtitle">Real-world applications built with passion</p>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card" id="project-chatbot">
+                    <div class="project-visual">
+                        <div class="project-mockup">
+                            <div class="mockup-screen chat-ui">
+                                <div class="chat-header"><span class="chat-dot"></span><span
+                                        class="chat-dot"></span><span class="chat-dot"></span></div>
+                                <div class="chat-messages">
+                                    <div class="chat-bubble bot">Hello! How can I help?</div>
+                                    <div class="chat-bubble user">Tell me about AI</div>
+                                    <div class="chat-bubble bot">AI is fascinating!</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags"><span class="project-tag">HTML</span><span
+                                class="project-tag">CSS</span><span class="project-tag">JavaScript</span><span
+                                class="project-tag">Flask</span><span class="project-tag">OpenAI</span></div>
+                        <h3 class="project-title">AI Chatbot Web Application</h3>
+                        <p class="project-description">An intelligent chatbot powered by OpenAI API with a sleek dark UI
+                            interface.</p><a href="https://github.com/deva7411/Deva-s-AIChatBot" target="_blank"
+                            class="project-link">View Project →</a>
+                    </div>
+                </article>
+                <article class="project-card" id="project-student-management">
+                    <div class="project-visual">
+                        <div class="project-mockup">
+                            <div class="mockup-screen student-ui">
+                                <div class="student-header">Student Management System</div>
+                                <div class="student-content">SMS Portal</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags"><span class="project-tag">HTML</span><span
+                                class="project-tag">CSS</span><span class="project-tag">JavaScript</span></div>
+                        <h3 class="project-title">Student Management System</h3>
+                        <p class="project-description">A comprehensive system for managing student records and academic
+                            data.</p><a href="https://github.com/deva7411/Best-Degree-College" class="project-link">View
+                            Project →</a>
+                    </div>
+                </article>
+                <article class="project-card" id="project-analysis">
+                    <div class="project-visual">
+                        <div class="project-mockup">
+                            <div class="mockup-screen chart-ui">
+                                <div class="chart-bars">
+                                    <div class="bar" style="height:60%"></div>
+                                    <div class="bar" style="height:80%"></div>
+                                    <div class="bar" style="height:45%"></div>
+                                    <div class="bar" style="height:90%"></div>
+                                    <div class="bar" style="height:70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags"><span class="project-tag">Python</span><span
+                                class="project-tag">Pandas</span><span class="project-tag">Data Viz</span></div>
+                        <h3 class="project-title">Product Price Analysis</h3>
+                        <p class="project-description">Comprehensive data analysis with visualization and insights.</p>
+                        <a href="#" class="project-link">Comming Soon →</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-avatar">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-ring delay-1"></div>
+                        <div class="avatar-ring delay-2"></div>
+                        <div class="avatar-inner">👨‍💻</div>
+                    </div>
+                    <div class="floating-badges">
+                        <div class="badge badge-1"><span>🎓</span> CodeNest Trainee</div>
+                        <div class="badge badge-2"><span>💼</span> Full-Stack Dev</div>
+                        <div class="badge badge-3"><span>🧩</span> Problem Solver</div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="section-header left"><span class="section-tag">Get to Know Me</span>
+                        <h2 class="section-title">About Me</h2>
+                    </div>
+                    <div class="about-text">
+                        <p class="highlight-text">I'm <span class="text-gradient">Deeven V M</span>, a passionate
+                            Full-Stack Developer and Python enthusiast trained at <span class="text-gradient">CodeNest,
+                                Bengaluru</span>.</p>
+                        <p>I love building real-world applications, AI-powered systems, and clean user interfaces.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat"><span class="stat-number" data-count="6">0</span><span
+                                class="stat-label">Projects</span></div>
+                        <!-- <div class="stat"><span class="stat-number" data-count="5">0</span><span
+                                class="stat-label">Clients</span></div> -->
+                        <div class="stat"><span class="stat-number" data-count="6">0</span><span
+                                class="stat-label">Technologies</span></div>
+                    </div>
+                    <div class="about-cta" style="margin-top: 2rem;">
+                        <a href="deeven2026.pdf" target="_blank" class="btn btn-primary" download="Deeven_Resume.pdf">
+                            <span class="btn-text">Download Resume</span>
+                            <span class="btn-glow"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="section-header"><span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have a project in mind? Let's create something amazing together</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>enochdeevenvm@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>Doddathekahalli, Chikkaballapur, Karnataka, India</p>
+                        </div>
+                    </div>
+                    <div class="social-links"><a href="https://github.com" target="_blank" class="social-link"
+                            aria-label="GitHub">GitHub</a><a href="https://linkedin.com" target="_blank"
+                            class="social-link" aria-label="LinkedIn">LinkedIn</a><a href="mailto:deevenvm@gmail.com"
+                            class="social-link" aria-label="Email">Email</a><a href="https://wa.me/917411340075"
+                            target="_blank" class="social-link whatsapp" aria-label="WhatsApp">WhatsApp</a></div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name"
+                            required placeholder="John Doe"></div>
+                    <div class="form-group"><label for="email">Your Email</label><input type="email" id="email"
+                            name="email" required placeholder="john@example.com"></div>
+                    <div class="form-group"><label for="message">Your Message</label><textarea id="message"
+                            name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full"><span class="btn-text">Send
+                            Message</span><span class="btn-glow"></span></button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo"><span class="logo-text">Deeven</span><span class="logo-dot"></span></div>
+                <p>Crafting digital experiences with code and creativity.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Deeven V M. All rights reserved.</p>
+                <!-- <p>Made with ❤ in Bengaluru</p> -->
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
