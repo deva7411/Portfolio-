@@ -98,7 +98,8 @@ function typeEffect() {
 }
 typeEffect();
 
-// === THREE.JS 3D BACKGROUND ===
+// === THREE.JS 3D BACKGROUND - DISABLED AS PER REQUEST ===
+/*
 const canvas = document.getElementById('bgCanvas');
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
@@ -252,16 +253,15 @@ function animate() {
     renderer.render(scene, camera);
 }
 animate();
+*/
 
-// Handle resize
+// Resize handler updated
 window.addEventListener('resize', () => {
-    camera.aspect = window.innerWidth / window.innerHeight;
-    camera.updateProjectionMatrix();
-    renderer.setSize(window.innerWidth, window.innerHeight);
-
-    // Update hero 3D size on resize
-    heroSize = getHeroSize();
-    heroRenderer.setSize(heroSize, heroSize);
+    // Only update hero if it exists
+    if (typeof heroCamera !== 'undefined' && typeof heroRenderer !== 'undefined') {
+        heroSize = getHeroSize();
+        heroRenderer.setSize(heroSize, heroSize);
+    }
 });
 
 // === 3D HERO AVATAR ===
@@ -588,10 +588,12 @@ if (!isTouchDevice && !isMobile) {
 
 // === PARALLAX EFFECT ===
 document.addEventListener('scroll', () => {
-    const scrolled = window.scrollY;
-    document.querySelectorAll('.section-header').forEach(header => {
-        header.style.transform = `translateY(${scrolled * 0.03}px)`;
-    });
+    if (window.innerWidth > 767) {
+        const scrolled = window.scrollY;
+        document.querySelectorAll('.section-header').forEach(header => {
+            header.style.transform = `translateY(${scrolled * 0.03}px)`;
+        });
+    }
 });
 
 console.log('🚀 Portfolio loaded successfully!');
